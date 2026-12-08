@@ -27,10 +27,11 @@ python -m pip install chromadb sentence-transformers "transformers>=4.37" torch 
 ## Збір даних
 
 ```bash
-python src/download_data.py
+python src/download.py
+python src/prepare.py
 ```
 
-Скрипт отримує 1000 анотацій через arXiv API, зберігає їх у `data/arxiv_raw.jsonl`, виконує очищення, чанкування та формує data card. Додаткові бібліотеки для цього етапу не потрібні.
+Перший скрипт отримує 1000 анотацій через arXiv API, другий очищує дані та зберігає документи й чанки у JSONL. Файл `data/sample.txt` містить 10 випадкових документів для ручної перевірки. Статистика виводиться в консоль. Додаткові бібліотеки не потрібні.
 
 ## Структура
 
