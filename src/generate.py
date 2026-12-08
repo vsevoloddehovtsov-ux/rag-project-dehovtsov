@@ -11,7 +11,7 @@ model = AutoModelForCausalLM.from_pretrained(
 def generate_answer(query, chunks):
     context = "\n\n".join(f"[{i}] {c['text']}" for i, c in enumerate(chunks, 1))
     messages = [
-        {"role": "system", "content": "Answer only using the provided context. Cite sources using [1], [2], etc. If the context is insufficient, say: Not enough information."},
+        {"role": "system", "content": "Answer in 1-2 short sentences using only the context. End each factual sentence with a source number like [1]. If the context is insufficient, say: Not enough information."},
         {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {query}"}
     ]
 
@@ -19,7 +19,7 @@ def generate_answer(query, chunks):
         messages, tokenize=False, add_generation_prompt=True
     )
     inputs = tokenizer(prompt, return_tensors="pt", add_special_tokens=False).to(model.device)
-    output = model.generate(**inputs, max_new_tokens=256, do_sample=False)
+    output = model.generate(**inputs, max_new_tokens=80, do_sample=False)
     return tokenizer.decode(output[0][inputs.input_ids.shape[1]:], skip_special_tokens=True)
 
 if __name__ == "__main__":
