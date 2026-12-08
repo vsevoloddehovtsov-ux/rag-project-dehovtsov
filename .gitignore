@@ -3,3 +3,4 @@ __pycache__/
 .idea/
 data/arxiv-metadata-oai-snapshot.json
 *.zip
+data/arxiv_raw.jsonl
