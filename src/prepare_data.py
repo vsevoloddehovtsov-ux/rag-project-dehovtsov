@@ -8,7 +8,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 data = root / "data"
 report = root / "reports" / "lab-2"
-source = data / "arxiv-metadata-oai-snapshot.json"
+source = data / "arxiv_raw.jsonl"
 
 def clean(text):
     text = html.unescape(text)
@@ -24,13 +24,13 @@ def main():
     data.mkdir(exist_ok=True)
     report.mkdir(parents=True, exist_ok=True)
     if not source.exists():
-        raise SystemExit(f"Download arXiv Dataset and extract it to {source}")
+        raise SystemExit(f"Run python src/download_data.py to create {source}")
 
     raw = []
     with source.open(encoding="utf-8") as f:
         for line in f:
             item = json.loads(line)
-            if re.match(r"^24(?:0[1-9]|1[0-2])\.", item["id"]) and "cs.LG" in item["categories"].split():
+            if item["published"].startswith("2024") and "cs.LG" in item["categories"].split():
                 raw.append(item)
                 if len(raw) == 1000:
                     break
@@ -86,12 +86,13 @@ def main():
     card = f"""# Data card
 
 ## Джерело та ліцензія
-arXiv Dataset, Cornell University:
-https://www.kaggle.com/datasets/Cornell-University/arxiv
+Офіційний arXiv API:
+https://info.arxiv.org/help/api/user-manual.html
+Умови використання: https://info.arxiv.org/help/api/tou.html
 
 Метадані та анотації — CC0 1.0.
 Повні тексти статей не використовуються.
-Відібрано перші 1000 записів категорії cs.LG за ідентифікаторами 2024 року.
+Відібрано перші 1000 записів категорії cs.LG, поданих у 2024 році, у порядку зростання дати подання.
 
 ## Статистика
 - Документів до очищення: {len(raw)}
@@ -110,7 +111,7 @@ https://www.kaggle.com/datasets/Cornell-University/arxiv
     card += """
 
 ## Обмеження
-Корпус містить лише англомовні або переважно англомовні анотації з категорії cs.LG за 2024 рік. Повні тексти, таблиці та рисунки відсутні. Вибірка залежить від версії та порядку записів у джерелі. Короткі анотації утворюють один чанк. Частоти слів наведено без видалення стоп-слів.
+Корпус містить лише англомовні або переважно англомовні анотації з категорії cs.LG за 2024 рік. Повні тексти, таблиці та рисунки відсутні. Вибірка охоплює початкову частину 2024 року, а не рівномірно весь рік; API може повертати оновлені версії анотацій. Короткі анотації утворюють один чанк. Частоти слів наведено без видалення стоп-слів.
 
 ## Ручна перевірка
 10 випадкових документів наведено у sample-review.md. Спостереження необхідно записати після їх перегляду.
