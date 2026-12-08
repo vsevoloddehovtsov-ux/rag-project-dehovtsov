@@ -39,7 +39,7 @@ if not path.exists():
         time.sleep(3.1)
 
     if len(papers) != 1000:
-        raise SystemExit("Отримано не 1000 документів")
+        raise SystemExit("ххх")
 
     with path.open("w", encoding="utf-8") as f:
         for paper in papers.values():
