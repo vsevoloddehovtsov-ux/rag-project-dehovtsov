@@ -1,0 +1,219 @@
+SIMULATION — GPT answers; BM25 + TF-IDF + RRF (60); NOT Qwen/MiniLM/ChromaDB execution.
+Corpus: 1064 actual chunks. Top-5 retrieval; top-3 context. Reference-aware manual GPT generation, not a blind benchmark.
+
+1/30: How can catastrophic forgetting be reduced in federated class-incremental learning?
+FedCLASS combines old and new class scores through self-distillation to preserve previously learned knowledge [1].
+Top-5: 2401.00622_0, 2401.05605_0, 2401.02457_0, 2401.02561_1, 2401.01010_0
+Context: [1] 2401.00622_0, [2] 2401.05605_0, [3] 2401.02457_0
+Цитати: ['2401.00622_0']
+Статус: ok
+
+2/30: What resources should be optimized to make large language models more efficient?
+Optimize computational, memory, energy, financial and network resources [2].
+Top-5: 2402.05114_0, 2401.00625_0, 2401.08683_0, 2401.07927_0, 2401.08092_0
+Context: [1] 2402.05114_0, [2] 2401.00625_0, [3] 2401.08683_0
+Цитати: ['2401.00625_0']
+Статус: ok
+
+3/30: How does WSAC improve an offline reinforcement learning policy while maintaining safety?
+WSAC trains an actor against two adversarial value critics to improve a reference policy while preserving safety [1].
+Top-5: 2401.00629_0, 2401.03786_0, 2401.03306_0, 2401.02244_0, 2401.04056_0
+Context: [1] 2401.00629_0, [2] 2401.03786_0, [3] 2401.03306_0
+Цитати: ['2401.00629_0']
+Статус: ok
+
+4/30: How can retraining be used to evaluate graph neural network explanations?
+Retrain the network using relationships identified as important or unimportant, then evaluate its generalization [1].
+Top-5: 2401.00633_0, 2401.02290_0, 2401.04829_0, 2401.07927_0, 2401.06122_0
+Context: [1] 2401.00633_0, [2] 2401.02290_0, [3] 2401.04829_0
+Цитати: ['2401.00633_0']
+Статус: ok
+
+5/30: How can copyrighted books in language model training datasets be detected?
+A detection framework identifies potentially copyrighted book content and estimates confidence that it was included in training data [1].
+Top-5: 2401.00676_0, 2401.02991_0, 2401.06059_0, 2401.05908_0, 2401.06751_0
+Context: [1] 2401.00676_0, [2] 2401.02991_0, [3] 2401.06059_0
+Цитати: ['2401.00676_0']
+Статус: ok
+
+6/30: How can reinforcement learning be used for data assimilation in chaotic systems?
+An RL agent learns state corrections from full or partial observations to minimize forecast error [1].
+Top-5: 2401.00916_0, 2401.07604_0, 2401.06783_0, 2401.02349_0, 2401.02523_0
+Context: [1] 2401.00916_0, [2] 2401.07604_0, [3] 2401.06783_0
+Цитати: ['2401.00916_0']
+Статус: ok
+
+7/30: How can high-altitude platforms improve federated learning between satellites?
+High-altitude platforms serve as distributed parameter servers, while NOMA improves communication efficiency between satellites [1].
+Top-5: 2401.00685_0, 2401.05308_0, 2401.06634_0, 2401.04928_0, 2401.03560_0
+Context: [1] 2401.00685_0, [2] 2401.05308_0, [3] 2401.06634_0
+Цитати: ['2401.00685_0']
+Статус: ok
+
+8/30: How can soft community memberships in hypergraphs be visualized?
+HyperNEO combines mixed-membership stochastic block models with dimensionality reduction to preserve soft community memberships [1].
+Top-5: 2401.00688_0, 2401.08197_0, 2401.01482_0, 2401.03194_0, 2401.07066_0
+Context: [1] 2401.00688_0, [2] 2401.08197_0, [3] 2401.01482_0
+Цитати: ['2401.00688_0']
+Статус: ok
+
+9/30: Can self-supervised pretraining improve skin lesion classification with limited labeled data?
+Yes. Barlow Twins self-supervised pretraining improves classification with limited labeled data, and further task-specific pretraining improves feature extraction [3].
+Top-5: 2401.04746_0, 2402.03325_0, 2401.00692_0, 2401.06278_0, 2401.07990_0
+Context: [1] 2401.04746_0, [2] 2402.03325_0, [3] 2401.00692_0
+Цитати: ['2401.00692_0']
+Статус: ok
+
+10/30: What techniques improve named entity recognition using pretrained language models?
+Decaying auxiliary loss, triplet token blending and task-optimal prediction heads improve named entity recognition [2].
+Top-5: 2401.03175_0, 2401.00698_0, 2401.03515_0, 2401.01862_0, 2401.06817_0
+Context: [1] 2401.03175_0, [2] 2401.00698_0, [3] 2401.03515_0
+Цитати: ['2401.00698_0']
+Статус: ok
+
+11/30: How can generative adversarial networks be used to create new bridge designs?
+A GAN trained on existing bridge designs generates new bridge types by sampling its low-dimensional latent space [1].
+Top-5: 2401.00700_0, 2401.05964_0, 2401.05442_0, 2401.07187_0, 2401.03156_0
+Context: [1] 2401.00700_0, [2] 2401.05964_0, [3] 2401.05442_0
+Цитати: ['2401.00700_0']
+Статус: ok
+
+12/30: What are the applications of graph neural networks in intelligent transportation systems?
+Applications include traffic forecasting, vehicle control, traffic signal control, transportation safety, demand prediction and parking management [1].
+Top-5: 2401.00713_0, 2401.08147_0, 2401.06040_0, 2401.00755_0, 2401.02723_0
+Context: [1] 2401.00713_0, [2] 2401.08147_0, [3] 2401.06040_0
+Цитати: ['2401.00713_0']
+Статус: ok
+
+13/30: How does federated learning help predict infant brain connectivity with scarce data?
+FedGmTE-Net++ aggregates local learning across hospitals while preserving privacy and uses regularization and two-step imputation for incomplete data [1].
+Top-5: 2401.01383_0, 2401.10285_0, 2401.05308_0, 2401.02561_1, 2401.04472_0
+Context: [1] 2401.01383_0, [2] 2401.10285_0, [3] 2401.05308_0
+Цитати: ['2401.01383_0']
+Статус: ok
+
+14/30: What challenges arise when diffusion models are used for image super-resolution?
+Challenges include high computational demands, comparability, limited explainability and color shifts [3].
+Top-5: 2401.02411_0, 2401.02015_0, 2401.00736_0, 2401.06127_0, 2401.08689_0
+Context: [1] 2401.02411_0, [2] 2401.02015_0, [3] 2401.00736_0
+Цитати: ['2401.00736_0']
+Статус: ok
+
+15/30: How can character-level TF-IDF and text embeddings improve product catalog search?
+Combining character-level TF-IDF with language model embeddings improves SKU search while balancing speed and accuracy [1].
+Top-5: 2401.00737_0, 2401.06802_0, 2401.02344_0, 2401.03512_0, 2401.01172_0
+Context: [1] 2401.00737_0, [2] 2401.06802_0, [3] 2401.02344_0
+Цитати: ['2401.00737_0']
+Статус: ok
+
+16/30: How can node saliency improve graph classification?
+SAR-GNN estimates global node saliency and emphasizes salient nodes during feature aggregation [1].
+Top-5: 2401.00755_0, 2401.05478_0, 2401.02682_0, 2401.03350_0, 2401.05468_0
+Context: [1] 2401.00755_0, [2] 2401.05478_0, [3] 2401.02682_0
+Цитати: ['2401.00755_0']
+Статус: ok
+
+17/30: How can ensembles of Dirichlet process mixtures improve unsupervised outlier detection?
+Random subspace and subsampling ensembles improve robustness and computational efficiency, while variational inference accelerates estimation [1].
+Top-5: 2401.00773_0, 2401.05453_0, 2401.01010_0, 2401.07062_0, 2402.05114_0
+Context: [1] 2401.00773_0, [2] 2401.05453_0, [3] 2401.01010_0
+Цитати: ['2401.00773_0']
+Статус: ok
+
+18/30: How does SecFormer accelerate privacy-preserving inference for Transformer models?
+SecFormer eliminates expensive exponential and maximum operations and uses efficient SMPC protocols for other nonlinear functions [1].
+Top-5: 2401.00793_0, 2401.01294_0, 2401.02889_0, 2401.02450_0, 2401.02561_1
+Context: [1] 2401.00793_0, [2] 2401.01294_0, [3] 2401.02889_0
+Цитати: ['2401.00793_0']
+Статус: ok
+
+19/30: What methods are used to automate feature selection for tabular data?
+Priority-based random grid search and greedy search select predictive feature combinations [1].
+Top-5: 2401.00961_0, 2401.04266_0, 2401.07488_0, 2401.06263_0, 2401.04266_1
+Context: [1] 2401.00961_0, [2] 2401.04266_0, [3] 2401.07488_0
+Цитати: ['2401.00961_0']
+Статус: ok
+
+20/30: How can ADMM be used to update the weights of pruned large language models?
+ADMM efficiently updates weights in pruned layers and can be combined with gradual pruning mask selection [1].
+Top-5: 2401.02938_0, 2401.03619_0, 2401.04301_0, 2401.08683_0, 2401.06102_0
+Context: [1] 2401.02938_0, [2] 2401.03619_0, [3] 2401.04301_0
+Цитати: ['2401.02938_0']
+Статус: ok
+
+21/30: Compare how FedCLASS and FedGmTE-Net++ address challenges in federated learning.
+FedCLASS reduces catastrophic forgetting through self-distillation [2]. FedGmTE-Net++ addresses scarce and incomplete brain connectivity data using federated learning and imputation [1].
+Top-5: 2401.01383_0, 2401.00622_0, 2401.04928_0, 2401.01303_1, 2401.01479_0
+Context: [1] 2401.01383_0, [2] 2401.00622_0, [3] 2401.04928_0
+Цитати: ['2401.00622_0', '2401.01383_0']
+Статус: ok
+
+22/30: Compare the approaches of SecFormer and ADMM-based pruning to making large models more efficient.
+SecFormer optimizes secure inference through efficient nonlinear operations [2]. ADMM-based pruning efficiently updates model weights after pruning [1].
+Top-5: 2401.02938_0, 2401.00793_0, 2401.03619_0, 2401.04408_0, 2401.05667_0
+Context: [1] 2401.02938_0, [2] 2401.00793_0, [3] 2401.03619_0
+Цитати: ['2401.00793_0', '2401.02938_0']
+Статус: ok
+
+23/30: How do SAR-GNN and retraining-based evaluation address the importance of graph components?
+SAR-GNN emphasizes salient nodes during aggregation [2]. Retraining-based evaluation tests how attributed graph relationships support generalization [1].
+Top-5: 2401.00633_0, 2401.00755_0, 2401.02290_0, 2401.03114_0, 2401.07503_0
+Context: [1] 2401.00633_0, [2] 2401.00755_0, [3] 2401.02290_0
+Цитати: ['2401.00755_0', '2401.00633_0']
+Статус: ok
+
+24/30: Compare diffusion-based image super-resolution and GAN-based bridge design in terms of goals and methods.
+Not enough information.
+Top-5: 2401.02411_0, 2401.06127_0, 2401.00700_0, 2401.05964_0, 2401.00736_0
+Context: [1] 2401.02411_0, [2] 2401.06127_0, [3] 2401.00700_0
+Цитати: []
+Статус: refused
+
+25/30: How do federated learning for satellites and federated learning for infant brain connectivity address different constraints?
+NomaFedHAP improves satellite communication through high-altitude platforms and NOMA [2]. FedGmTE-Net++ shares learning across hospitals and addresses scarce, incomplete connectivity data [1].
+Top-5: 2401.01383_0, 2401.00685_0, 2401.02586_0, 2401.04928_0, 2401.06953_0
+Context: [1] 2401.01383_0, [2] 2401.00685_0, [3] 2401.02586_0
+Цитати: ['2401.00685_0', '2401.01383_0']
+Статус: ok
+
+26/30: Compare the objectives of WSAC and reinforcement learning for Lorenz system data assimilation.
+WSAC improves a reference policy while maintaining safety [1]. Lorenz data assimilation uses RL to learn corrections that minimize forecast error [2].
+Top-5: 2401.00629_0, 2401.00916_0, 2401.07604_0, 2401.03932_0, 2401.02349_0
+Context: [1] 2401.00629_0, [2] 2401.00916_0, [3] 2401.07604_0
+Цитати: ['2401.00629_0', '2401.00916_0']
+Статус: ok
+
+27/30: How do I bake a traditional Swedish saffron bun?
+Not enough information.
+Top-5: 2401.01242_0, 2401.04978_0, 2401.07359_1, 2401.02283_0, 2401.06210_0
+Context: [1] 2401.01242_0, [2] 2401.04978_0, [3] 2401.07359_1
+Цитати: []
+Статус: refused
+
+28/30: What were the exact ticket prices for the 1896 Olympic Games opening ceremony?
+Not enough information.
+Top-5: 2401.04536_0, 2401.01502_0, 2401.08077_0, 2401.09471_0, 2401.03494_0
+Context: [1] 2401.04536_0, [2] 2401.01502_0, [3] 2401.08077_0
+Цитати: []
+Статус: refused
+
+29/30: What is the official postal address of the municipal library in Säffle?
+Not enough information.
+Top-5: 2401.10262_0, 2401.03921_0, 2401.06005_0, 2401.03301_0, 2401.07359_0
+Context: [1] 2401.10262_0, [2] 2401.03921_0, [3] 2401.06005_0
+Цитати: []
+Статус: refused
+
+30/30: How many grams of butter are required for a classic French croissant recipe?
+Not enough information.
+Top-5: 2401.03065_0, 2401.02889_0, 2401.04572_0, 2401.06009_0, 2401.06118_0
+Context: [1] 2401.03065_0, [2] 2401.02889_0, [3] 2401.04572_0
+Цитати: []
+Статус: refused
+
+Recall@5: 1.0000 (26/26)
+Валідні цитати: 0.8333 (25/30)
+Коректні відмови: 1.0000 (4/4)
+Усі еталонні чанки в top-5: 26/26
+Усі еталонні чанки в top-3: 25/26
+These are simulation metrics, not measurements of Qwen or the original dense retriever.
